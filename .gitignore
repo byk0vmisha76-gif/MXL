@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+mxl_settings.json
+.mxl-minexlauncher/
